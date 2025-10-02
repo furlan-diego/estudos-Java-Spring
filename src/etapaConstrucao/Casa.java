@@ -30,7 +30,7 @@ public class Casa {
     }
 }
 
-//Para falar sobre metodos criei duas classes PlantaDaCasa e etapaConstrucao.Casa. Os exemplos podem ser vistos nas duas classes.
+//Para falar sobre metodos criei duas classes etapaConstrucao.PlantaDaCasa e etapaConstrucao.Casa. Os exemplos podem ser vistos nas duas classes.
 
 //Metodos ou funcoes são blocos de codigos que realizam uma tarefa especifica e que podem ser reutilizados em diferentes partes do programa.
 

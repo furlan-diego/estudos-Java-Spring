@@ -1,3 +1,5 @@
+package logicaCondicional;
+
 import java.util.Scanner;
 
 public class EstruturaIfElse {

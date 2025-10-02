@@ -1,6 +1,30 @@
 package associacao;
 
 public class Carro {
+    //Atributo do tipo Motor
+    private Motor motor;
+
+    public Carro(Motor motor) {
+        this.motor = motor;
+    }
+
+    public Carro(int cilindradas) {
+        this.motor = new Motor(cilindradas);    //Inicializamos a nosso objeto motor dentro da nossa classe carro e atribuimos o tipo Motor como atributo da nossa classe Carro.
+    }
+
+    //Expondo nosso motor com metodos getter e setter.
+    public Motor getMotor() {
+        return motor;
+    }
+
+    public void setMotor(Motor motor) {
+        this.motor = motor;
+    }
+
+    public void mostrarCilindradas(){
+        System.out.println("Carro com motor de: " + motor.getCilindradas() + " cilindradas");
+    }
+
 }
 
 //Composição e Agregação em Orientação a Objetos.

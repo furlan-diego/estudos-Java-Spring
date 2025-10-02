@@ -1,3 +1,5 @@
+package estruturaRepeticao;
+
 public class ExpressoaCondicionalTernario {
 
     public static void main(String[] args) {

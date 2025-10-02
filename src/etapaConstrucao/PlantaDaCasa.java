@@ -1,3 +1,5 @@
+package etapaConstrucao;
+
 public class PlantaDaCasa {
 
     //Atributos:
@@ -61,3 +63,14 @@ public class PlantaDaCasa {
 //Um objeto é uma instancia de uma classe, em termos simples, um objeto é uma entidade que possui estado(atributos) e comportamentos(metodos)
 //Estado: Representado pelos atributos(variaveis) do objeto.
 //Comportamento: Representado pelos metodos(funcoes) do objeto.
+
+
+/*CLASSES: Uma classe é uma estrutura que define um tipo de Objeto.
+ * Ela pode conter atributos(variaveis) e metodos(funcoes) que descrevem e manipulam o objeto. */
+
+/*INTERFACE: Uma interface é uma referencia a um conjunto de metodosque uma classe deve implementar.
+ * Interfaces são usadas para garantir que diferentes classes implementem os mesmos metodos, promovendo a interoperabilidade.*/
+
+/* PACOTES: Um pacote é um agrupamento de classes e interfaces relacionadas
+ * ele ajuda a organizar o código e evita conflitos de nomes.
+ * Pacotes também ajudam a ontrolar o acesso às classes e interfaces.*/

@@ -1,3 +1,5 @@
+package estruturaRepeticao;
+
 public class EstruturaFor {
     public static void main(String[] args) {
         int contador = 0;

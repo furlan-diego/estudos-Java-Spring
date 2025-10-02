@@ -1,3 +1,5 @@
+package estruturaRepeticao;
+
 public class Arrays {
     public static void main(String[] args) {
     //Declaração de array
@@ -26,7 +28,7 @@ public class Arrays {
 
 }
 
-//Arrays são uma estrutura de dados que armazenam uma coleção de elementos de um mesmo tipo, em uma sequencia ordenada.
+//estruturaRepeticao.Arrays são uma estrutura de dados que armazenam uma coleção de elementos de um mesmo tipo, em uma sequencia ordenada.
 //É útil para armazenar um número fixo de elementos.
 //O tamanho do Array é definido no momento de sua criação e não pode ser alterado.
 //Todos os elementos de um array devem ser obrigatoriamente de um mesmo tipo.

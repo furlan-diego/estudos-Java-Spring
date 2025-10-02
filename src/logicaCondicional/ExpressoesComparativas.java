@@ -1,3 +1,5 @@
+package logicaCondicional;
+
 public class ExpressoesComparativas {
     public static void main(String[] args) {
 

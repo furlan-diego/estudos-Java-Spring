@@ -1,3 +1,5 @@
+package estruturaRepeticao;
+
 public class While {
     public static void main(String[] args) {
 
